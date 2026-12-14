@@ -1,0 +1,27 @@
+# Kampania C – 4 kubity (priorytet 3, test QB5 i pula 4Q).
+# Wyłączony jeden kubit peryferyjny x 2 kolejności CNOT (rosnąca / malejąca).
+campaign: C_4q
+n_qubits: 4
+parity_qubit: QB3
+shots_per_circuit: 2000
+rounds: 5
+round_order_seed: 3141004
+max_circuits_per_job: null
+
+quick:
+  rounds: 1
+  shots_per_circuit: 200
+
+configurations:
+  # bez QB1
+  - {id: C01, controls: [QB2, QB4, QB5], cnot_order: [QB2, QB4, QB5]}
+  - {id: C02, controls: [QB2, QB4, QB5], cnot_order: [QB5, QB4, QB2]}
+  # bez QB2
+  - {id: C03, controls: [QB1, QB4, QB5], cnot_order: [QB1, QB4, QB5]}
+  - {id: C04, controls: [QB1, QB4, QB5], cnot_order: [QB5, QB4, QB1]}
+  # bez QB4
+  - {id: C05, controls: [QB1, QB2, QB5], cnot_order: [QB1, QB2, QB5]}
+  - {id: C06, controls: [QB1, QB2, QB5], cnot_order: [QB5, QB2, QB1]}
+  # bez QB5
+  - {id: C07, controls: [QB1, QB2, QB4], cnot_order: [QB1, QB2, QB4]}
+  - {id: C08, controls: [QB1, QB2, QB4], cnot_order: [QB4, QB2, QB1]}

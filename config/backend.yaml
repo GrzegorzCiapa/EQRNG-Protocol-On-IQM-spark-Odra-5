@@ -1,0 +1,18 @@
+# Wspólne ustawienia połączenia z IQM Odra 5 (bez sekretów; token tylko w token.env).
+env_file: token.env
+# Adres serwera: najpierw IQM_SERVER_URL / SERVER z token.env, potem ta wartość.
+default_server_url: https://odra5.e-science.pl/cocos
+
+poll_interval_s: 2          # odpytywanie statusu zadania
+retry_delay_s: 15           # przerwa po błędzie sieci
+max_status_retries: 50      # kolejne nieudane odpytania tego samego zadania
+max_submit_retries: 10      # ponowne wysłania jednej paczki (nowy job_id)
+result_timeout_s: 600       # limit na pobranie wyniku po statusie DONE
+
+# true: przed każdą paczką sprawdzana jest domyślna kalibracja serwera; gdy się zmieni,
+# tworzony jest nowy obiekt backendu (bez ponownej transpilacji – obwody są już fizyczne).
+follow_default_calibration: true
+
+transpile:
+  optimization_level: 1
+  seed_transpiler: 20261214

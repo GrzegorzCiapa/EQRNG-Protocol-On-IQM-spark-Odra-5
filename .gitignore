@@ -1,2 +1,23 @@
+# Sekrety – nigdy do repozytorium
+token.env
 *.env
-Peryferyjne/5Qbits/token.env
+secrets/
+
+# Dane pomiarowe i wyniki (poza gitem do czasu publikacji)
+data/
+data_quick/
+data_sim/
+results/
+results_quick/
+results_sim/
+*.zip
+*.sha256
+
+# Robocze materiały / eksporty Overleaf
+Claude outputs/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

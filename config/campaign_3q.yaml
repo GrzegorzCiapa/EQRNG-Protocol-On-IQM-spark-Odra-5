@@ -1,0 +1,27 @@
+# Kampania A – 3 kubity (priorytet 1, rozstrzygająca).
+# Parzystość zawsze na QB3; para kubitów sterujących z 6 par peryferyjnych x 2 kolejności CNOT.
+campaign: A_3q
+n_qubits: 3
+parity_qubit: QB3
+shots_per_circuit: 2000
+rounds: 6
+round_order_seed: 3141001        # ziarno losowania kolejności konfiguracji w każdej rundzie
+max_circuits_per_job: null       # null = cały wzór [EQ,B0,EQ,B1,...,EQ,H] w jednym zadaniu
+
+quick:
+  rounds: 1
+  shots_per_circuit: 200
+
+configurations:
+  - {id: A01, controls: [QB1, QB2], cnot_order: [QB1, QB2]}
+  - {id: A02, controls: [QB1, QB2], cnot_order: [QB2, QB1]}
+  - {id: A03, controls: [QB1, QB4], cnot_order: [QB1, QB4]}
+  - {id: A04, controls: [QB1, QB4], cnot_order: [QB4, QB1]}
+  - {id: A05, controls: [QB1, QB5], cnot_order: [QB1, QB5]}
+  - {id: A06, controls: [QB1, QB5], cnot_order: [QB5, QB1]}
+  - {id: A07, controls: [QB2, QB4], cnot_order: [QB2, QB4]}
+  - {id: A08, controls: [QB2, QB4], cnot_order: [QB4, QB2]}
+  - {id: A09, controls: [QB2, QB5], cnot_order: [QB2, QB5]}
+  - {id: A10, controls: [QB2, QB5], cnot_order: [QB5, QB2]}
+  - {id: A11, controls: [QB4, QB5], cnot_order: [QB4, QB5]}
+  - {id: A12, controls: [QB4, QB5], cnot_order: [QB5, QB4]}

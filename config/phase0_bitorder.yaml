@@ -1,0 +1,15 @@
+# Faza 0: empiryczna kolejność bitów w `memory`.
+# 6 obwodów (pusty + X na QB1..QB5), pomiar wszystkich 5 kubitów, jedno zadanie.
+name: phase0_bitorder
+shots_per_circuit: 1000
+qubits: [QB1, QB2, QB3, QB4, QB5]
+
+# Kryterium ścisłe z instrukcji: dla każdego j co najmniej `min_fraction` strzałów
+# ma jedynkę dokładnie na jednej, oczekiwanej pozycji. Niespełnione -> STOP.
+min_fraction: 0.90
+
+# Kryterium identyfikacyjne (używane tylko po jawnym --phase0-criterion identification):
+# pozycja oczekiwana ma największy przyrost udziału jedynek względem obwodu pustego,
+# przyrost >= min_lift, a na pozostałych pozycjach |zmiana| <= max_crosstalk.
+min_lift: 0.30
+max_crosstalk: 0.10

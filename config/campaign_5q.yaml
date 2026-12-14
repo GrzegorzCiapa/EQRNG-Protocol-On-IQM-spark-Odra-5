@@ -1,0 +1,19 @@
+# Kampania B – 5 kubitów (priorytet 2, pula do §7.3).
+# Wszystkie 4 kubity peryferyjne sterujące; 4 cykliczne przesunięcia kolejności QB1->QB2->QB4->QB5.
+campaign: B_5q
+n_qubits: 5
+parity_qubit: QB3
+shots_per_circuit: 2000
+rounds: 5
+round_order_seed: 3141005
+max_circuits_per_job: null
+
+quick:
+  rounds: 1
+  shots_per_circuit: 200
+
+configurations:
+  - {id: B01, controls: [QB1, QB2, QB4, QB5], cnot_order: [QB1, QB2, QB4, QB5]}
+  - {id: B02, controls: [QB1, QB2, QB4, QB5], cnot_order: [QB2, QB4, QB5, QB1]}
+  - {id: B03, controls: [QB1, QB2, QB4, QB5], cnot_order: [QB4, QB5, QB1, QB2]}
+  - {id: B04, controls: [QB1, QB2, QB4, QB5], cnot_order: [QB5, QB1, QB2, QB4]}
